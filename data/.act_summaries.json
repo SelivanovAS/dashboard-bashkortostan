@@ -2661,5 +2661,110 @@
       "status": "ready"
     },
     "generated_at": "2026-11-27T03:46:26+00:00"
+  },
+  "81fa3223d568ef4a": {
+    "summary": "Суд установил, что денежные средства были переведены со счета наследодателя на карту ответчика после момента смерти, а законных оснований для их приобретения ответчик не доказал. При этом апелляционная инстанция исключила из суммы неосновательного обогащения необходимые расходы на погребение, подтвержденные документами, в размере ... руб., оставив взыскание в уменьшенном размере.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 35016,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "03df853142f46555813cd656dfe46792a2d998d2b7b8c0d5fc06a760ab44b10d",
+      "raw_chars": 16683,
+      "prepared_chars": 16683,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60715650&case_uid=48e5da5c-7874-487d-b4d7-8f9e03aaaa67&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-02T11:30:55+00:00",
+      "case_number": "33-18242/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-03T03:45:38+00:00"
+  },
+  "ea7c0028cb9e0581": {
+    "summary": "Суды первой и апелляционной инстанций неправомерно включили в состав выморочного имущества прицеп, опираясь лишь на данные ГИБДД о регистрации, хотя учетная регистрация не подтверждает права собственности наследодателя на день открытия наследства. Факт реального наличия и принадлежности транспортного средства заемщику не установлен, а списание средств со счетов после смерти требует отдельной правовой оценки.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 47968,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "0f4216ef0d496e4f90a9d4fe29b27e1a7cd601327a6e2c7b311cdf2b71514a6e",
+      "raw_chars": 23481,
+      "prepared_chars": 23481,
+      "source_url": "https://6kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26119541&case_uid=f221d382-e224-4ad7-b293-258d3efac2d5&delo_id=2800001&new=2800001",
+      "court_domain": "6kas.sudrf.ru",
+      "received_at": "2026-12-02T11:29:00+00:00",
+      "case_number": "8Г-20202/2026",
+      "stage": "cassation",
+      "judicial_uid": "03RS0028-01-2025-001261-42",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-03T03:45:52+00:00"
+  },
+  "9d678b421c15f172": {
+    "summary": "Суд отказал в иске, так как истёк общий трёхлетний срок исковой давности по требованиям о взыскании основного долга и процентов, исчисляемому от дня, следующего за последним платёжным сроком по договору. Ответчик своевременно заявлял о применении давности, а банк не доказал уважительных причин пропуска срока обращения в суд.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "outcome_conflict",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 45515,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 45515,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "9be81886811508b37c31ce0d3cfcf57b7be8ee4bd80f7f4a4b9f713ff2836e90",
+      "raw_chars": 22136,
+      "prepared_chars": 22136,
+      "source_url": "https://gafuriysky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=191204036&case_uid=2ba7046a-9733-48ab-8ae5-312922903d04&delo_id=1540005&new=0",
+      "court_domain": "gafuriysky--bkr.sudrf.ru",
+      "received_at": "2026-12-02T07:28:49+00:00",
+      "case_number": "2-1169/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0037-01-2026-001524-53",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-03T03:46:21+00:00"
   }
 }
