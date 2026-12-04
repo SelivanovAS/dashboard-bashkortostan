@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T08:38:52+05:00",
+  "updated_at": "2026-12-04T08:47:33+05:00",
   "cases": [
     {
       "id": "2-708/2026",
@@ -3814,7 +3814,29 @@
         "act_decision_date": "20.10.2026",
         "act_notification_kind": "new_publication",
         "act_source_url": "https://6kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26260216&case_uid=3435a22a-8402-4e90-869b-ffc424c7925d&delo_id=2800001&new=2800001",
-        "act_received_at": "2026-12-03T07:34:08+00:00"
+        "act_received_at": "2026-12-03T07:34:08+00:00",
+        "act_analysis": {
+          "html": "<p><b>Почему:</b> Суд отказал в солидарном взыскании с директора ООО, так как Закон о защите прав потребителей возлагает ответственность на исполнителя — юридическое лицо, вступившее в договор с потребителем, а не на руководителя, действующего от его имени. Кассация подтвердила разумность уменьшенной суммы судебных расходов, учитывая характер спора, длительность рассмотрения и объем работы представителя.</p>",
+          "source": "llm_summary",
+          "act_date": "20.10.2026",
+          "generated_at": "2026-12-04T03:46:41+00:00",
+          "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+          "source_hash": "2977dab71230dcc655b94d5f57a10bf5b535c930f46657adf5991306824896a9",
+          "preparation": {
+            "version": "full-act-v1",
+            "source_hash": "2977dab71230dcc655b94d5f57a10bf5b535c930f46657adf5991306824896a9",
+            "raw_chars": 25583,
+            "prepared_chars": 25583,
+            "source_url": "https://6kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26260216&case_uid=3435a22a-8402-4e90-869b-ffc424c7925d&delo_id=2800001&new=2800001",
+            "court_domain": "6kas.sudrf.ru",
+            "received_at": "2026-12-03T07:34:08+00:00",
+            "case_number": "8Г-21561/2026",
+            "stage": "cassation",
+            "judicial_uid": "03RS0002-01-2025-007559-83",
+            "identity_check": "matched_uid",
+            "status": "ready"
+          }
+        }
       },
       "import": {
         "operator": "Селиванов А.С.",
