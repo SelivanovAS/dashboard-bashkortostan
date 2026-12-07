@@ -2958,5 +2958,37 @@
       "status": "ready"
     },
     "generated_at": "2026-12-04T03:47:04+00:00"
+  },
+  "80bfabce1c3435bc": {
+    "summary": "Судебная коллегия признала доводы о необходимости приостановки или оставления иска без рассмотрения в связи с подачей заявления о банкротстве несостоятельными, поскольку процедура банкротства не была введена, а ГПК РФ не предусматривает такого основания для прекращения производства. Ответственность поручителя в полном объёме долга, включая проценты и неустойку, подтверждена отсутствием в договоре прямого условия об ограничении предельной суммы, а взысканная неустойка признана соразмерной последствиям нарушения.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 32870,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "a99cb6c96e5977b4fc05796809964ac2fc57d4fca858c6a889af8215ecc6dd02",
+      "raw_chars": 15184,
+      "prepared_chars": 15184,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60778261&case_uid=7631011c-a3da-4e01-b099-3d961e28a821&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-04T07:14:01+00:00",
+      "case_number": "33-18534/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-07T03:45:27+00:00"
   }
 }
