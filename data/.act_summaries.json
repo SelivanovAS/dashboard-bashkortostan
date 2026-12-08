@@ -2990,5 +2990,133 @@
       "status": "ready"
     },
     "generated_at": "2026-12-07T03:45:27+00:00"
+  },
+  "b329debc3839a5b9": {
+    "summary": "Суд признал бездействие банка незаконным, так как после вступления в силу решения о расторжении договора и полном исполнении обязательств в 2022 году задолженность отсутствовала, однако банк до сентября 2026 года передавал в БКИ сведения о просрочке 72 800 рублей. Моральный вред оценен в 5000 рублей с учётом длительности нарушения и низкого рейтинга заёмщика, а требование обязать банк направить корректирующие сведения отклонено, так как они уже внесены в БКИ в ходе рассмотрения дела.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 36921,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "b50b6917904f985e9d331b294b56ea89389ca6f2dc72fcd4e1d881b9e5c5afae",
+      "raw_chars": 17491,
+      "prepared_chars": 17491,
+      "source_url": "https://karmaskalinsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=191260246&case_uid=cce00f21-83e0-4d39-92c3-1dad0b861c1b&delo_id=1540005&new=0",
+      "court_domain": "karmaskalinsky--bkr.sudrf.ru",
+      "received_at": "2026-12-08T02:46:06+00:00",
+      "case_number": "2-1153/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0048-01-2026-001360-59",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-08T03:45:39+00:00"
+  },
+  "29619c82066f8c02": {
+    "summary": "Судебная коллегия изменила дату начала начисления процентов за пользование чужими средствами с 31 декабря 2022 года на 18 апреля 2025 года (день направления претензии), так как не установлено, что ответчик узнал о повторном зачислении средств ранее, а истец затяжал с обращением в суд. Сумма процентов снижена с 49 839,87 до 16 503,73 рублей, государственная пошлина — до 4 327,60 рублей.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 30763,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "0007a1417655592371b34bc50429ebdfb9f35f2abc0e8ac75e89bd8c126e4dce",
+      "raw_chars": 14499,
+      "prepared_chars": 14499,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60973051&case_uid=30807dbd-a367-4d30-a2c4-c624dd8e2f21&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-07T07:15:43+00:00",
+      "case_number": "33-19386/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-08T03:46:05+00:00"
+  },
+  "607f57f4a414dfe0": {
+    "summary": "Суд установил, что наследственное имущество заемщика состоит только из денежных средств на счетах на сумму 537,31 руб., которое по закону перешло в собственность РФ как выморочное. Ответственность Территориального управления Росимущества ограничена стоимостью этого имущества, взыскание произведено в указанных пределах. Доводы об злоупотреблении правом банком и необходимости указания порядка исполнения в резолютивной части суда отклонены как необоснованные.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 46429,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "31ed3b4707b0d07f352c77ec65b0a71a09a00fd51bf9b7a329625495bb16dbd9",
+      "raw_chars": 22467,
+      "prepared_chars": 22467,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60972193&case_uid=4bbac130-3bb6-4fc5-82e0-6634536874ee&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-08T03:35:38+00:00",
+      "case_number": "33-19350/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-08T03:46:25+00:00"
+  },
+  "9d883f0e28a36b56": {
+    "summary": "Суд установил, что наследственное имущество умершего заемщика состоит только из денежных средств на счетах (9 487,26 руб.), является выморочным и перешло в собственность РФ, поэтому ответчик отвечает по долгам в пределах этой стоимости. Апелляционная коллегия отклонила доводы о злоупотреблении правом банка и необоснованном взыскании пошлины, подтвердив пропорциональное распределение судебных расходов.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 48091,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "18e94ba522e74a2586076eb7a16f82422254dfd7d46d74343be983c44063f7da",
+      "raw_chars": 23490,
+      "prepared_chars": 23490,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60972269&case_uid=2b2b6902-c18d-46ac-8b1b-c31664d4d48b&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-08T03:36:13+00:00",
+      "case_number": "33-19355/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-08T03:46:48+00:00"
   }
 }
