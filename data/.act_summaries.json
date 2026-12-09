@@ -3118,5 +3118,142 @@
       "status": "ready"
     },
     "generated_at": "2026-12-08T03:46:48+00:00"
+  },
+  "b39152b6a3f2dd5b": {
+    "summary": "Суд установил, что наследственное имущество Мишиной Л.В. является выморочным, так как наследники не обращались к нотариусу и фактического принятия наследства не совершали, вследствие чего оно перешло в собственность Российской Федерации. Ответственность по долгам наследодателя наступила в пределах стоимости выморочного имущества — денежных средств на счетах в ПАО Сбербанк общей суммой 2430 руб.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 34565,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "78cb19a91b7ca674ab943f3d9dd41edb6a0bc5f50b592743f7fd04bd594e3506",
+      "raw_chars": 16030,
+      "prepared_chars": 16030,
+      "source_url": "https://leninsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=201069337&case_uid=7264d921-8666-471f-b6f6-9a2d6cf19a8e&delo_id=1540005&new=0",
+      "court_domain": "leninsky--bkr.sudrf.ru",
+      "received_at": "2026-12-09T02:27:19+00:00",
+      "case_number": "2-5660/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0004-01-2025-012476-67",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:45:31+00:00"
+  },
+  "874ebb75c92988e7": {
+    "summary": "Суд установил, что наследственное имущество заемщика состоит только из денежных средств на счетах (1504,65 руб.), которые по закону перешли в федеральную собственность как выморочное имущество, поскольку наследники отказались от наследства, а иных наследников нет. Ответственность Росимущества по долгам наследодателя ограничена стоимостью этого имущества, а доводы об злоупотреблении правом банка и необоснованности взыскания госпошлины судом отклонены как необоснованные.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 50068,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "6d633fdf77ae89d8837a19cb6f292bbb1de773dff4c1781678ba34d52dc29af3",
+      "raw_chars": 24580,
+      "prepared_chars": 24580,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60972672&case_uid=b4b3560c-63b0-46f8-9162-840761ebdc33&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-09T03:11:12+00:00",
+      "case_number": "33-19404/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:45:49+00:00"
+  },
+  "a9401ea877b39e35": {
+    "summary": "Суд установил, что наследственное имущество заемщика состоит только из денежных средств на счетах общей стоимостью 22,83 руб., иных активов не выявлено. В силу закона выморочное имущество перешло в собственность РФ, поэтому ТУ Росимущества отвечает по долгам наследодателя в пределах этой суммы. Доводы об злоупотреблении правым банка и неправомерном взыскании госпошлины отклонены: взыскан лишь малая часть основного долга, а процессуальный кодекс обязывает возмещать расходы пропорционально удовлетворенным требованиям независимо от налоговых льгот органа власти.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "answer_too_long",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 51603,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 51603,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "2a577559df4376e6c5e125b5a611a640f8c8998e3d466882291dd206575cb1b8",
+      "raw_chars": 25310,
+      "prepared_chars": 25310,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60973495&case_uid=76af22e5-e6bf-47dc-b57b-39358e8910ae&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-09T03:11:43+00:00",
+      "case_number": "33-19456/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:46:20+00:00"
+  },
+  "fed78ff98903fa5e": {
+    "summary": "Суд отказал в иске, так как срок исковой давности по каждому просроченному платежу истёк до обращения банка в суд, а правила о перерыве, приостановлении и восстановлении давности к требованиям кредиторов наследодателя не применяются. Наследственное имущество, признанное выморочным и перешедшее к РФ, ограничивается суммой на счетах заёмщика (10 106,63 руб.), однако требования предъявлены с пропуском установленного срока.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 45792,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "21d59c0289d06c640d2f8988553ab476207b7418007b2e3c26c4fd8499785455",
+      "raw_chars": 22125,
+      "prepared_chars": 22125,
+      "source_url": "https://leninsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=199733776&case_uid=f084759a-4e4e-4626-9a65-7e54d0ae0a49&delo_id=1540005&new=0",
+      "court_domain": "leninsky--bkr.sudrf.ru",
+      "received_at": "2026-12-08T07:15:36+00:00",
+      "case_number": "2-5382/2026",
+      "stage": "first_instance",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-09T03:46:45+00:00"
   }
 }
