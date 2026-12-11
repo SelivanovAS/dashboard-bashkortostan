@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T08:38:56+05:00",
+  "updated_at": "2026-12-11T03:48:23+00:00",
   "cases": [
     {
       "id": "33-23964/2026",
@@ -31396,7 +31396,29 @@
         "act_notification_kind": "new_publication",
         "act_received_at": "2026-12-11T02:46:15+00:00",
         "act_source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=260975453&case_uid=cedae3b5-e0bd-4878-a859-bcb342c94c8e&delo_id=1540005&new=0",
-        "act_decision_date": "23.11.2026"
+        "act_decision_date": "23.11.2026",
+        "act_analysis": {
+          "html": "<p><b>Почему:</b> Суд установил, что истец является наследником вклада на основании действующего завещательного распоряжения, сведения о котором банк подтвердил в ответе на судебный запрос. Отсутствие оригинала документа и его отказ нотариусу не препятствуют признанию права собственности, так как в банке зафиксирован статус ЭЗР, подписанного наследодателем, с указанием истца в качестве единственного наследника.</p>",
+          "source": "llm_summary",
+          "act_date": "23.11.2026",
+          "generated_at": "2026-12-11T03:47:35+00:00",
+          "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+          "source_hash": "d209bfb8767dcf8e94efc6635379278bf4cc37f553c0d9f35c8287a8a87f2f40",
+          "preparation": {
+            "version": "full-act-v1",
+            "source_hash": "d209bfb8767dcf8e94efc6635379278bf4cc37f553c0d9f35c8287a8a87f2f40",
+            "raw_chars": 8299,
+            "prepared_chars": 8299,
+            "source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=260975453&case_uid=cedae3b5-e0bd-4878-a859-bcb342c94c8e&delo_id=1540005&new=0",
+            "court_domain": "sovetsky--bkr.sudrf.ru",
+            "received_at": "2026-12-11T02:46:15+00:00",
+            "case_number": "2-5371/2026",
+            "stage": "first_instance",
+            "judicial_uid": "03RS0007-01-2026-008050-10",
+            "identity_check": "matched_uid",
+            "status": "ready"
+          }
+        }
       },
       "appeal": null
     },
@@ -43879,7 +43901,29 @@
         "act_decision_date": "20.10.2026",
         "act_notification_kind": "new_publication",
         "act_source_url": "https://6kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26020293&case_uid=00482533-2676-4aba-93a4-b4f2b22debaa&delo_id=2800001&new=2800001",
-        "act_received_at": "2026-12-11T03:24:39+00:00"
+        "act_received_at": "2026-12-11T03:24:39+00:00",
+        "act_analysis": {
+          "html": "<p><b>Почему:</b> Кассационный суд отменил апелляционное определение, так как оно не проверило доводы ответчика о расходовании средств на нужды семьи и с согласия истца, а также не оценило доказательства перечислений алиментов и передачи денег матери истца. Суд указал, что доходы истца (кроме целевой выплаты за ранение) являлись совместной собственностью супругов, поэтому истец должен был доказать расходование средств не на нужды семьи, чего апелляционная инстанция не установила.</p>",
+          "source": "llm_summary",
+          "act_date": "20.10.2026",
+          "generated_at": "2026-12-11T03:48:04+00:00",
+          "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+          "source_hash": "7135aae25be4364a03f71739154f71c0d52bac5dd0ddef63c8d116efd9f91592",
+          "preparation": {
+            "version": "full-act-v1",
+            "source_hash": "7135aae25be4364a03f71739154f71c0d52bac5dd0ddef63c8d116efd9f91592",
+            "raw_chars": 22967,
+            "prepared_chars": 22967,
+            "source_url": "https://6kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26020293&case_uid=00482533-2676-4aba-93a4-b4f2b22debaa&delo_id=2800001&new=2800001",
+            "court_domain": "6kas.sudrf.ru",
+            "received_at": "2026-12-11T03:24:39+00:00",
+            "case_number": "8Г-19333/2026",
+            "stage": "cassation",
+            "judicial_uid": "03RS0017-01-2025-011029-33",
+            "identity_check": "matched_header",
+            "status": "ready"
+          }
+        }
       },
       "import": {
         "operator": "Селиванов А.С.",

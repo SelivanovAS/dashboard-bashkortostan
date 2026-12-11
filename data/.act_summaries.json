@@ -3255,5 +3255,101 @@
       "status": "ready"
     },
     "generated_at": "2026-12-09T03:46:45+00:00"
+  },
+  "e2a62dff6b144a10": {
+    "summary": "Суд установил, что истец является наследником вклада на основании действующего завещательного распоряжения, сведения о котором банк подтвердил в ответе на судебный запрос. Отсутствие оригинала документа и его отказ нотариусу не препятствуют признанию права собственности, так как в банке зафиксирован статус ЭЗР, подписанного наследодателем, с указанием истца в качестве единственного наследника.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 20084,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "d209bfb8767dcf8e94efc6635379278bf4cc37f553c0d9f35c8287a8a87f2f40",
+      "raw_chars": 8299,
+      "prepared_chars": 8299,
+      "source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=260975453&case_uid=cedae3b5-e0bd-4878-a859-bcb342c94c8e&delo_id=1540005&new=0",
+      "court_domain": "sovetsky--bkr.sudrf.ru",
+      "received_at": "2026-12-11T02:46:15+00:00",
+      "case_number": "2-5371/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0007-01-2026-008050-10",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-11T03:47:37+00:00"
+  },
+  "a8b429c2b5130ef9": {
+    "summary": "Кассационный суд отменил апелляционное определение, так как оно не проверило доводы ответчика о расходовании средств на нужды семьи и с согласия истца, а также не оценило доказательства перечислений алиментов и передачи денег матери истца. Суд указал, что доходы истца (кроме целевой выплаты за ранение) являлись совместной собственностью супругов, поэтому истец должен был доказать расходование средств не на нужды семьи, чего апелляционная инстанция не установила.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 46830,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "cassation",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "7135aae25be4364a03f71739154f71c0d52bac5dd0ddef63c8d116efd9f91592",
+      "raw_chars": 22967,
+      "prepared_chars": 22967,
+      "source_url": "https://6kas.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=26020293&case_uid=00482533-2676-4aba-93a4-b4f2b22debaa&delo_id=2800001&new=2800001",
+      "court_domain": "6kas.sudrf.ru",
+      "received_at": "2026-12-11T03:24:39+00:00",
+      "case_number": "8Г-19333/2026",
+      "stage": "cassation",
+      "judicial_uid": "03RS0017-01-2025-011029-33",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-11T03:48:10+00:00"
+  },
+  "47b053900156ed6d": {
+    "summary": "Суд отказал в отмене решения финансового уполномоченного, признав услугу «Своя ставка Плюс» не отдельной услугой, а изменением процентной ставки по кредиту, оформленным через пакет за отдельную плату, что противоречит ст. 5 Закона № 353-ФЗ и делает такие условия ничтожными. Дополнительно суд установил, что плата за обслуживание пакета в фиксированной сумме 1630 руб. не имеет обоснования в тарифах и условиях договора, что свидетельствует о наличии скрытых комиссий и нарушении права потребителя на информацию (ст. 12 Закона № 2300-1).",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 47441,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "93f34e5aaf9f495d174508d217a8083af6b599fea9e846c9d181024b5fc081e7",
+      "raw_chars": 23290,
+      "prepared_chars": 23290,
+      "source_url": "https://neftekamsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=263110409&case_uid=d5ecebca-4ff0-4893-a857-21abeb01bd3e&delo_id=1540005&new=0",
+      "court_domain": "neftekamsky--bkr.sudrf.ru",
+      "received_at": "2026-12-10T11:13:10+00:00",
+      "case_number": "2-2505/2026",
+      "stage": "first_instance",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-11T03:48:15+00:00"
   }
 }
