@@ -3639,5 +3639,37 @@
       "status": "ready"
     },
     "generated_at": "2026-12-14T03:49:25+00:00"
+  },
+  "6122c2656a3bf29d": {
+    "summary": "Судебная коллегия подтвердила решение, так как заемщик надлежащим образом извещался электронным письмом и СМС о заседании, а его неявка без уважительных причин не препятствовала рассмотрению дела. Доводы о несоразмерности неустойки отклонены, поскольку ходатайство о снижении не заявлялось в первой инстанции, а доказательств явной несоразмерности не представлено; расчет долга истца не опровергнут ответчиками.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 50812,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "ad758e3c29dc2ebf39ab5b030489c180cf9b67fd585310f87bd5dce2d61ae7dd",
+      "raw_chars": 25247,
+      "prepared_chars": 25247,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61169576&case_uid=b86cfb58-776f-4612-8808-1fe5cdd08cd5&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-15T03:37:42+00:00",
+      "case_number": "33-20285/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-15T03:45:38+00:00"
   }
 }
