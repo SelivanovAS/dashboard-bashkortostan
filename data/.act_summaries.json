@@ -3671,5 +3671,165 @@
       "status": "ready"
     },
     "generated_at": "2026-12-15T03:45:38+00:00"
+  },
+  "31111a373e689f99": {
+    "summary": "Суд отказал в удовлетворении иска, так как истец, являясь единственным участником и директором ООО «ФРЕЙМ», осознанно подтвердил перевод средств на счёт этого общества в Сбербанке, несмотря на известные ему ограничения по счёту, а доказательств ошибочного ввода реквизитов сотрудником банка не представлено. Применение Закона о защите прав потребителей отклонено, поскольку спорный перевод был исполнением обязательства перед юрлицом в рамках предпринимательской деятельности, а не для личных нужд, а назначение платежа «возврат материальной помощи» не подтверждено документами.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 42791,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "e41717506024ad8a61edd8f555af296b143a5084159a878dbd5881bd15cc85c4",
+      "raw_chars": 20874,
+      "prepared_chars": 20874,
+      "source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=257482009&case_uid=92283e8a-1a81-43b6-9275-deb6918d71c1&delo_id=1540005&new=0",
+      "court_domain": "sovetsky--bkr.sudrf.ru",
+      "received_at": "2026-12-16T02:56:25+00:00",
+      "case_number": "2-4745/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0007-01-2026-006730-90",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:49:22+00:00"
+  },
+  "00d7aa7798bd9f1a": {
+    "summary": "Апелляционный суд отменил взыскание упущенной выгоды, так как обращение ответчика с иском и ходатайством об обеспечении иска является правомерной реализацией права на судебную защиту, а не противоправным действием. Истец не доказала виновное поведение ответчика, направленное на причинение вреда, а также не подтвердила, что при обычных условиях получила бы доходы от арестованных средств, и не ходатайствовала о замене мер обеспечения.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 28839,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "2a94761d6ab2ed69f815428ed9e6e947da7de2f82a9c70d9fd16a8ea1d9b8b41",
+      "raw_chars": 13334,
+      "prepared_chars": 13334,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60812357&case_uid=e2f64d50-054c-4237-9082-1c666d66cfb0&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-15T07:15:59+00:00",
+      "case_number": "33-18668/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:49:33+00:00"
+  },
+  "f686e713e3277966": {
+    "summary": "Судебная коллегия подтвердила взыскание задолженности и обращение взыскания на заложенный автомобиль, так как нарушение платежной дисциплины заемщиком установлено, расчет банка соответствует договору и закону, а неустойка соразмерна обязательству. Доводы об ненадлежащем извещении, неверной ставке и несоразмерности залога признаны необоснованными: извещение направлено и доставлено, ставка применена верно, а задолженность превышает установленный законом порог от стоимости имущества.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 30893,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "33a3244698154b77ff8513ea9e7823c706cf95a94f42fa3a1b4cf4c9c242486b",
+      "raw_chars": 14142,
+      "prepared_chars": 14142,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60953207&case_uid=5dcaebe6-6b73-4745-891c-eef4b38ea77e&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-15T07:20:11+00:00",
+      "case_number": "33-19254/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:49:43+00:00"
+  },
+  "a7d74ac2efa8c4b4": {
+    "summary": "Апелляционный суд подтвердил наложение ареста на имущество ответчиков, так как истец доказал реальную угрозу неисполнения решения суда, а выбранная мера обеспечения соразмерна требованиям. Доводы жалобы об отсутствии доказательств невозможности исполнения акта отклонены, поскольку бремя доказывания необходимости мер лежит на истце, а суд учёл поведение ответчиков и предмет спора.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 12653,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "49b2793e7c9c6c0d044619f558817074e568dea6794f1737c74cbc4cc6acf2f8",
+      "raw_chars": 4118,
+      "prepared_chars": 4118,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61139839&case_uid=2bfc23c6-b0ce-4d85-8685-bb31ce3741d7&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-15T07:22:10+00:00",
+      "case_number": "33-20132/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:49:47+00:00"
+  },
+  "e6284d7f1edad9b6": {
+    "summary": "Суд отказал в иске, так как не доказано принятие ответчиком наследства после смерти заемщика Кудимовой С.Р., а наследственное дело не заводилось. Наследственное имущество, за счет которого могли быть удовлетворены требования кредитора, судом не установлено.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 33482,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "7cd40eea1f9f3060799dad6ee4ef4bb15685868b0c2181cf373e3dbe2122a2e2",
+      "raw_chars": 15605,
+      "prepared_chars": 15605,
+      "source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=259838259&case_uid=dc7c93a2-0522-4e03-aa2f-0b7cdf95ce53&delo_id=1540005&new=0",
+      "court_domain": "sovetsky--bkr.sudrf.ru",
+      "received_at": "2026-12-15T11:51:41+00:00",
+      "case_number": "2-5111/2026",
+      "stage": "first_instance",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-16T03:49:53+00:00"
   }
 }

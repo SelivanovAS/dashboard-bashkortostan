@@ -2,6 +2,7 @@
   "version": 1,
   "track": "plaintiff_light",
   "archived_count": 234,
+  "updated_at": "2026-12-16T03:50:36+00:00",
   "cases": [
     {
       "id": "М-4399/2026",
@@ -54337,7 +54338,29 @@
         "act_received_at": "2026-12-15T11:51:41+00:00",
         "act_source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=259838259&case_uid=dc7c93a2-0522-4e03-aa2f-0b7cdf95ce53&delo_id=1540005&new=0",
         "act_decision_date": "26.11.2026",
-        "motivirovka_date": "09.12.2026"
+        "motivirovka_date": "09.12.2026",
+        "act_analysis": {
+          "html": "<p><b>Почему:</b> Суд отказал в иске, так как не доказано принятие ответчиком наследства после смерти заемщика Кудимовой С.Р., а наследственное дело не заводилось. Наследственное имущество, за счет которого могли быть удовлетворены требования кредитора, судом не установлено.</p>",
+          "source": "llm_summary",
+          "act_date": "26.11.2026",
+          "generated_at": "2026-12-16T03:49:49+00:00",
+          "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+          "source_hash": "7cd40eea1f9f3060799dad6ee4ef4bb15685868b0c2181cf373e3dbe2122a2e2",
+          "preparation": {
+            "version": "full-act-v1",
+            "source_hash": "7cd40eea1f9f3060799dad6ee4ef4bb15685868b0c2181cf373e3dbe2122a2e2",
+            "raw_chars": 15605,
+            "prepared_chars": 15605,
+            "source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=259838259&case_uid=dc7c93a2-0522-4e03-aa2f-0b7cdf95ce53&delo_id=1540005&new=0",
+            "court_domain": "sovetsky--bkr.sudrf.ru",
+            "received_at": "2026-12-15T11:51:41+00:00",
+            "case_number": "2-5111/2026",
+            "stage": "first_instance",
+            "judicial_uid": "",
+            "identity_check": "matched_header",
+            "status": "ready"
+          }
+        }
       },
       "appeal": null,
       "track": "plaintiff_light",
@@ -58664,6 +58687,5 @@
         "announced": true
       }
     }
-  ],
-  "updated_at": "2026-12-16T08:39:11+05:00"
+  ]
 }
