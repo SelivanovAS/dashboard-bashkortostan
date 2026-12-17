@@ -3831,5 +3831,101 @@
       "status": "ready"
     },
     "generated_at": "2026-12-16T03:49:53+00:00"
+  },
+  "6795c0bc707dd617": {
+    "summary": "Апелляционный суд отменил определение о возврате иска, так как на момент подачи заявления не было введено реструктуризации долгов супруги истца, а значит ограничения ст. 213.11 Закона о банкротстве не действовали. Арбитражный суд в вступившем в силу определении уже подтвердил, что спор о недействительности договоров поручительства не подсуден ему и подлежит рассмотрению в гражданском порядке.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 25477,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "3c5e83dcad599481c35944004b8f1dff035e7d4aa3c924acd907d92fc22174c4",
+      "raw_chars": 11145,
+      "prepared_chars": 11145,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61542792&case_uid=fd1fb033-5f2c-4dd1-873e-5f7db8d1b4e4&delo_id=5&new=5",
+      "court_domain": "vs--bkr.sudrf.ru",
+      "received_at": "2026-12-17T01:45:20+00:00",
+      "case_number": "33-22069/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-17T03:45:33+00:00"
+  },
+  "7d3b685f43a99e19": {
+    "summary": "Судебная коллегия признала доводы ответчика о несоразмерности неустойки несостоятельными, так как взысканная сумма штрафных санкций (63 797,14 руб.) при основной задолженности 1 445 759,20 руб. соответствует компенсационной природе неустойки и соразмерна последствиям нарушения обязательства. Оснований для снижения неустойки по ст. 333 ГК РФ нет: ответчик не представил доказательств явной несоразмерности или тяжелого материального положения, а его доход за полугодие составил около 1,9 млн руб.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 32182,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "fe7f27f8ce389f51d7ea432bbbf21bead85f22aed9f1d8a9431113dee1bb8f9c",
+      "raw_chars": 14868,
+      "prepared_chars": 14868,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61419302&case_uid=2f43da56-1063-4d60-a371-8064e6e0f613&delo_id=5&new=5",
+      "court_domain": "vs--bkr.sudrf.ru",
+      "received_at": "2026-12-17T02:40:10+00:00",
+      "case_number": "33-21470/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-17T03:45:53+00:00"
+  },
+  "b4f1cda3a0bd3148": {
+    "summary": "Суд отказал в восстановлении срока подачи заявления о судебных расходах, так как истец получил копию решения первой инстанции 27 мая 2025 г., а апелляционное определение было направлено 25 февраля 2026 г., но не получено по его вине. Наличие оплаченного представителя, обязанного следить за сроками, и знание об исходе дела через участника процесса исключают уважительность причин пропуска более чем на два недели после истечения срока 11 мая 2026 г.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 28954,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "6773661481625b77fc0cb82f3acd2f7949806bbe2ab52f191d08adcb3ea780a4",
+      "raw_chars": 13083,
+      "prepared_chars": 13083,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61186796&case_uid=08314eeb-22ae-4842-8091-8f8556095e61&delo_id=5&new=5",
+      "court_domain": "vs--bkr.sudrf.ru",
+      "received_at": "2026-12-17T02:51:00+00:00",
+      "case_number": "33-20387/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-17T03:46:20+00:00"
   }
 }
