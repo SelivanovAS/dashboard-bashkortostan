@@ -3927,5 +3927,69 @@
       "status": "ready"
     },
     "generated_at": "2026-12-17T03:46:20+00:00"
+  },
+  "47d8a9595812e8fc": {
+    "summary": "Суд апелляционной инстанции признал взысканные 90 000 руб. судебных расходов разумными, исходя из сложности дела, длительности разбирательства и объёма работы представителя на трёх инстанциях. Доводы жалобы об излишне высокой сумме отклонены как выражающие лишь несогласие с оценкой доказательств, а не нарушение закона.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 18729,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "ba817b152cca53d6f48fa4d9369073b63c7b3acf935e809eef98b6555784a0de",
+      "raw_chars": 7582,
+      "prepared_chars": 7582,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61048482&case_uid=1ab2867c-7d66-4581-a96c-6151a7cbdadc&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-17T11:17:23+00:00",
+      "case_number": "33-19730/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-18T03:45:39+00:00"
+  },
+  "768f4c1580678f44": {
+    "summary": "Апелляционное производство прекращено в связи с принятием суда отказа ООО «Интерпайп» от частной жалобы, поданного в установленном законом порядке до вынесения определения. Отказ от апелляционной жалобы является процессуальным правом стороны, соответствующим требованиям статьи 326 ГПК РФ, что исключает дальнейшее рассмотрение дела по существу.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 11753,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "165ba287976d4c0e510060df48a81d38d415796e9d4954d43599ec5d06d50899",
+      "raw_chars": 3732,
+      "prepared_chars": 3732,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61151835&case_uid=1dc64231-665c-4ad2-abe7-c0eba3e9b33c&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-17T11:18:54+00:00",
+      "case_number": "33-20155/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-18T03:45:53+00:00"
   }
 }
