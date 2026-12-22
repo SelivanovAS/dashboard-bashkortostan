@@ -3991,5 +3991,229 @@
       "status": "ready"
     },
     "generated_at": "2026-12-18T03:45:53+00:00"
+  },
+  "503ede85c25e338e": {
+    "summary": "Суд взыскал неустойку в полном размере 316 568,05 руб., так как страховщик не исполнил обязательства в сроки Закона об ОСАГО, а исполнение решения финансового уполномоченного не освобождает от пени за предшествующую просрочку. Ходатайство ответчика о снижении неустойки по ст. 333 ГК РФ отклонено за отсутствием доказательств несоразмерности и ссылаясь на недобросовестное поведение страховщика.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 47815,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "72152a87a1ddddac5a86eeeef576d2b449c8e5ec327349991dea65ebd88e9da7",
+      "raw_chars": 23396,
+      "prepared_chars": 23396,
+      "source_url": "https://davlekanovsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=191276912&case_uid=ba900f24-be5c-4345-8abb-0a0dd5bd5744&delo_id=1540005&new=0",
+      "court_domain": "davlekanovsky--bkr.sudrf.ru",
+      "received_at": "2026-12-22T01:58:58+00:00",
+      "case_number": "2-917/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0038-01-2026-001205-84",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-22T03:45:42+00:00"
+  },
+  "c62ef9bada14622a": {
+    "summary": "Суд подтвердил право потребителя изменить требование об устранении недостатков на возврат стоимости автомобиля, так как производственный дефект датчика дождя повторно проявился после гарантийного ремонта и не устранялся более 45 дней. Апелляционная инстанция снизила неустойку до 400 000 руб. и штраф до 500 000 руб. по ст. 333 ГК РФ, исходя из принципов разумности и соразмерности.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 74457,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "7d3be603ed76441bb82970a975e074ccce3497f45d68689bc859b1464406dda6",
+      "raw_chars": 38383,
+      "prepared_chars": 38383,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60742607&case_uid=823fdc33-b0bd-4645-9800-74be2b7ad6ae&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-22T03:04:13+00:00",
+      "case_number": "33-18343/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-22T03:46:11+00:00"
+  },
+  "8a88750d2659803b": {
+    "summary": "Судебная коллегия подтвердила взыскание задолженности по договорам поручительства, обеспечивших банковскую гарантию, поскольку банк исполнил обязательства по выплате бенефициару, а должники не представили доказательств отсутствия или меньшего размера долга. Жалоба на подсудность отклонена: при иске к нескольким ответчикам право выбора суда принадлежит истцу по ст. 31 ГПК РФ.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 39647,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "2e01997d945141504b217bb6639bd87285a4619f2d13b44d7b38094b08c3795a",
+      "raw_chars": 19430,
+      "prepared_chars": 19430,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=60973288&case_uid=33d5ebf4-ed46-402a-a863-0bf270fcb458&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-22T03:25:07+00:00",
+      "case_number": "33-19408/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-22T03:46:33+00:00"
+  },
+  "c321620084a16c17": {
+    "summary": "Суд определил, что штраф по ст. 16.1 Закона об ОСАГО является производной мерой ответственности, присуждаемой судом независимо от заявления, и не включается в цену иска. Цена имущественных требований (87 953,63 рубля) не превышает 100 000 рублей, поэтому дело подсудно мировому судье, а расходы на экспертизу и полиграфию без оснований для включения в цену иска не признаны.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 24334,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "e7ec3fea79c2a7fb534dbf73fcf981e2f0d74ef8bc5cc4a8d0438e001cae1599",
+      "raw_chars": 10492,
+      "prepared_chars": 10492,
+      "source_url": "https://vs--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=61120195&case_uid=030ae145-42db-4781-ad22-c96102fba026&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-22T03:27:59+00:00",
+      "case_number": "33-19990/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-22T03:46:51+00:00"
+  },
+  "6005a9d8137fde09": {
+    "summary": "Суд отказал в отмене решения финансового уполномоченного, установив, что пакет услуг «Домклик Плюс» с опцией «Своя ставка Плюс» фактически являлся согласованием существенного условия кредитного договора — процентной ставки, — а не отдельной услугой, создающей имущественное благо для заемщика. Финансовый уполномоченный действовал в пределах компетенции по Закону №123-ФЗ, поскольку рассматривал спор о возврате неправомерно удержанных платежей за финансовую услугу, а не о недействительности сделки, и имел право взыскать сумму, отличную от заявленной потребителем.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 86292,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "c363a589ce5f83bc22b3377958ce4141d843a0e7986b35717cce922ba927951c",
+      "raw_chars": 44663,
+      "prepared_chars": 44663,
+      "source_url": "https://kirovsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=260642321&case_uid=cccf9450-246d-4b26-9807-e55a92dd2931&delo_id=1540005&new=0",
+      "court_domain": "kirovsky--bkr.sudrf.ru",
+      "received_at": "2026-12-22T02:56:51+00:00",
+      "case_number": "2-9170/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0003-01-2026-011543-25",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-22T03:47:09+00:00"
+  },
+  "53974d73645514eb": {
+    "summary": "Суд отказал в удовлетворении иска, так как ответчики в ходе разбирательства добровольно погасили всю заявленную задолженность по кредитному договору, что подтверждено приходным кассовым ордером. Обязательства по долгам наследодателя прекратились исполнением за счет наследственного имущества, поэтому требования банка подлежат отклонению.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 20214,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "653c5f3d9d8e2dad58f8559adaf4cc91592a07571fd4bd2228920b222f8b5cbc",
+      "raw_chars": 8313,
+      "prepared_chars": 8313,
+      "source_url": "https://kirovsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=257464229&case_uid=32bcf37e-459d-4bf3-82d8-29afdb2b3b8c&delo_id=1540005&new=0",
+      "court_domain": "kirovsky--bkr.sudrf.ru",
+      "received_at": "2026-12-22T02:59:47+00:00",
+      "case_number": "2-7502/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0016-01-2026-001016-71",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-22T03:47:19+00:00"
+  },
+  "45a559852fc08302": {
+    "summary": "Суд отказал в иске, так как по ст. 2 ФЗ № 377-ФЗ обязательства ответчика — члена семьи погибшего участника СВО — по кредитному договору, заключённому до контракта супруга с МО, подлежат прекращению. Закон не ограничивает действие нормы только потребительскими кредитами, распространяя её на все кредитные договоры заемщика — члена семьи военнослужащего.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 36690,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "4f816a1f763ad4298993499f32fb471766cc0ae8db02cf56d40a797dddbfb4db",
+      "raw_chars": 17452,
+      "prepared_chars": 17452,
+      "source_url": "https://sovetsky--bkr.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=258278341&case_uid=bd618e35-208a-4e79-8380-9d1870e2a862&delo_id=1540005&new=0",
+      "court_domain": "sovetsky--bkr.sudrf.ru",
+      "received_at": "2026-12-22T03:01:35+00:00",
+      "case_number": "2-4824/2026",
+      "stage": "first_instance",
+      "judicial_uid": "03RS0016-01-2026-001660-79",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-22T03:47:30+00:00"
   }
 }
