@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T08:32:09+05:00",
+ "updated_at": "2026-12-25T08:44:14+05:00",
  "sources": {
   "appeal:oblsud": {
    "counts": [
@@ -1132,78 +1132,43 @@
   }
  },
  "last_run": {
-  "at": "2026-12-25T08:32:09",
+  "at": "2026-12-25T08:44:14",
   "alerts": [],
-  "requests_ok": 222,
-  "requests_failed": 4,
+  "requests_ok": 0,
+  "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 157,
-  "cards_planned": 620,
+  "cards_read": 0,
+  "cards_planned": 465,
   "cards_read_today": 313,
-  "cards_planned_today": 750,
-  "daily_attempts": 3,
+  "cards_planned_today": 752,
+  "daily_attempts": 4,
   "instances": {
    "first_instance": {
-    "read": 147,
-    "planned": 589,
+    "read": 0,
+    "planned": 443,
     "read_today": 148,
-    "planned_today": 564
+    "planned_today": 566
    },
    "appeal": {
-    "read": 9,
-    "planned": 25,
+    "read": 0,
+    "planned": 17,
     "read_today": 158,
     "planned_today": 174
    },
    "cassation": {
-    "read": 1,
-    "planned": 6,
+    "read": 0,
+    "planned": 5,
     "read_today": 7,
     "planned_today": 12
    }
   },
-  "latency": {
-   "n": 222,
-   "p50": 10.6,
-   "p90": 17.4,
-   "max": 26.4
-  },
-  "failure_latency": {
-   "http_502": {
-    "n": 1,
-    "p50": 60.1,
-    "p90": 60.1,
-    "max": 60.1
-   },
-   "http_504": {
-    "n": 2,
-    "p50": 30.0,
-    "p90": 30.1,
-    "max": 30.1
-   },
-   "invalid_card_request": {
-    "n": 1,
-    "p50": 16.1,
-    "p90": 16.1,
-    "max": 16.1
-   },
-   "read_timeout": {
-    "n": 1,
-    "p50": 65.1,
-    "p90": 65.1,
-    "max": 65.1
-   }
-  },
-  "fail_kinds": {
-   "invalid_card_request": 1,
-   "http_504": 2,
-   "read_timeout": 1,
-   "http_502": 1
-  },
+  "latency": {},
+  "failure_latency": {},
+  "fail_kinds": {},
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -1222,9 +1187,9 @@
   "courts_with_unrequested": 0,
   "courts_outage": 0,
   "cards_unreachable": 0,
-  "cards_unread_other": 463,
+  "cards_unread_other": 465,
   "run_deadline_seconds": 3300.0,
-  "run_deadline_reached": false
+  "run_deadline_reached": true
  },
  "act_publication_watch": {
   "date": "2026-12-25",
@@ -4245,9 +4210,9 @@
   "date": "2026-12-25",
   "region": "bashkortostan",
   "waiting": 669,
-  "due": 46,
-  "planned": 24,
-  "read": 1,
+  "due": 45,
+  "planned": 23,
+  "read": 0,
   "unread": 23,
   "published": 0,
   "backfilled": 0,
@@ -5435,8 +5400,8 @@
    {
     "key": "salavatskiy--bkr.sudrf.ru|1|2-483/2026|14.07.2026",
     "number": "2-483/2026",
-    "next_check_at": "2026-12-25",
-    "reason": "checked"
+    "next_check_at": "2027-01-01",
+    "reason": "scheduled"
    },
    {
     "key": "salavatsky--bkr.sudrf.ru|1|2-2131/2026|16.09.2026",
@@ -12175,7 +12140,7 @@
  "parsing_backlog": {
   "date": "2026-12-25",
   "region": "bashkortostan",
-  "cards_unread": 463,
+  "cards_unread": 465,
   "fi_without_card": 3,
   "candidates_pending": 1,
   "acts_unread": 160,
@@ -12185,17 +12150,9 @@
  "card_refresh": {
   "date": "2026-12-25",
   "region": "bashkortostan",
-  "planned": 181,
-  "read": 1,
+  "planned": 180,
+  "read": 0,
   "items": [
-   {
-    "key": "first_instance|https://salavatskiy--bkr.sudrf.ru/modules.php?case_id=243623303&case_uid=8dbeceba-6da3-4c65-ae24-475fb645f1c5&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "writ"
-    ],
-    "reason": "checked"
-   },
    {
     "key": "first_instance|https://sibaisky--bkr.sudrf.ru/modules.php?case_id=187203848&case_uid=7aa041d5-7a33-46cc-9cf0-657c15eea41a&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
@@ -13648,8 +13605,8 @@
     "read": 0
    },
    "first_instance": {
-    "planned": 161,
-    "read": 1
+    "planned": 160,
+    "read": 0
    }
   },
   "unread": 180
